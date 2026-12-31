@@ -866,3 +866,66 @@ header:not(.portada-inicio) nav a {
     line-height: 1.8;
   }
 }
+
+/* ===== AJUSTES FINALES DE BIOGRAFÍA ===== */
+
+#biografia {
+  background: #1b1b1b;
+  background-image: none;
+  box-sizing: border-box;
+  width: 100%;
+  max-width: none;
+  padding: 4rem 5%;
+}
+
+.biografia-contenido {
+  width: 100%;
+  max-width: 1150px;
+  margin: 0 auto;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.8fr);
+  gap: 3rem;
+}
+
+#biografia .biografia-imagen {
+  width: 100%;
+  max-width: 370px;
+  margin: 0 auto;
+}
+
+#biografia .biografia-imagen img {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+}
+
+/* Ajuste específico para celulares */
+
+@media screen and (max-width: 768px) {
+
+  #biografia {
+    padding: 2.5rem 1.25rem;
+  }
+
+  .biografia-contenido {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1.5rem;
+  }
+
+  #biografia .biografia-imagen {
+    position: static;
+    width: 100%;
+    max-width: 250px;
+    margin: 0 auto;
+  }
+
+  #biografia .biografia-imagen img {
+    width: 100%;
+    height: auto;
+  }
+
+  #biografia h2 {
+    font-size: 2.5rem;
+    margin-bottom: 1.5rem;
+  }
+}
