@@ -659,3 +659,66 @@ header.portada-inicio .logo-nombre {
   }
 }
 
+/* ===== ENCABEZADOS DE PÁGINAS INTERIORES ===== */
+
+body > header:not(.portada-inicio) {
+  background: #1b1b1b;
+  padding: 1.5rem 2rem;
+  text-align: center;
+  border-bottom: 1px solid var(--acento);
+}
+
+/* Nombre artístico */
+
+header:not(.portada-inicio) h1 {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: clamp(2.2rem, 4vw, 3.5rem);
+  font-weight: 400;
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+  text-transform: none;
+  margin: 0 0 1.2rem;
+}
+
+/* Nombre en una sola línea */
+
+header:not(.portada-inicio) .logo-nombre br {
+  display: none;
+}
+
+/* Ocultar retrato circular */
+
+header:not(.portada-inicio) .portrait {
+  display: none;
+}
+
+/* Menú de navegación */
+
+header:not(.portada-inicio) nav {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.8rem 2rem;
+  margin: 0;
+}
+
+header:not(.portada-inicio) nav a {
+  margin: 0;
+  font-size: 1rem;
+  font-weight: 400;
+}
+
+@media screen and (max-width: 768px) {
+  body > header:not(.portada-inicio) {
+    padding: 1.2rem 1rem;
+  }
+
+  header:not(.portada-inicio) nav {
+    gap: 0.7rem 1rem;
+  }
+
+  header:not(.portada-inicio) nav a {
+    font-size: 0.85rem;
+  }
+}
