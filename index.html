@@ -25,25 +25,65 @@
 
   <header class="portada-inicio">
 
-    <nav>
-      <a href="#biografia">Biografía</a>
-      <a href="videos.html">Videos</a>
-      <a href="clases.html">Clases</a>
-      <a href="piano colaborativo.html">Pianista Colaborativo</a>
-      <a href="premios.html">Premios</a>
-      <a href="eventos.html">Eventos</a>
-      <a href="#contacto">Contacto</a>
-    </nav>
+  <button class="menu-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="nav-principal">
+    <span>Menú</span>
+    <span class="menu-icon" aria-hidden="true">&#9776;</span>
+  </button>
 
-    <h1 class="logo-nombre">
-      <a href="index.html">
-        Alejandro<br>
-        Arroyo Alberto
-      </a>
-    </h1>
+  <nav id="nav-principal" aria-label="Navegación principal">
+    <a href="#biografia">Biografía</a>
+    <a href="videos.html">Videos</a>
+    <a href="clases.html">Clases</a>
+    <a href="piano colaborativo.html">Pianista Colaborativo</a>
+    <a href="premios.html">Premios</a>
+    <a href="eventos.html">Eventos</a>
+    <a href="#contacto">Contacto</a>
+  </nav>
 
-  </header>
+  <h1 class="logo-nombre">
+    <a href="index.html">
+      Alejandro<br>
+      Arroyo Alberto
+    </a>
+  </h1>
+    
+</header>
+  <script>
+  const botonMenu = document.querySelector('.menu-toggle');
+  const portada = document.querySelector('.portada-inicio');
+  const enlacesMenu = document.querySelectorAll('#nav-principal a');
 
+  portada.classList.add('menu-enhanced');
+
+  function cambiarMenu(abierto) {
+    botonMenu.setAttribute('aria-expanded', abierto);
+    botonMenu.querySelector('.menu-icon').textContent =
+      abierto ? '✕' : '☰';
+    botonMenu.querySelector('span').textContent =
+      abierto ? 'Cerrar' : 'Menú';
+  }
+
+  botonMenu.addEventListener('click', () => {
+    const abierto =
+      botonMenu.getAttribute('aria-expanded') === 'true';
+    cambiarMenu(!abierto);
+  });
+
+  enlacesMenu.forEach(enlace => {
+    enlace.addEventListener('click', () => {
+      cambiarMenu(false);
+    });
+  });
+
+  document.addEventListener('keydown', (evento) => {
+    if (evento.key === 'Escape') {
+      cambiarMenu(false);
+    }
+  });
+</script>
 <section id="biografia">
   <h2>Biografía</h2>
 
