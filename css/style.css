@@ -1051,3 +1051,35 @@ header.portada-inicio {
   }
 
 }
+
+/* Portada de escritorio más luminosa */
+
+@media screen and (min-width: 901px) {
+
+  header.portada-inicio {
+    background:
+      linear-gradient(
+        90deg,
+        transparent 30%,
+        rgba(20, 14, 10, 0.05) 45%,
+        rgba(20, 14, 10, 0.25) 75%,
+        rgba(20, 14, 10, 0.40) 100%
+      ),
+      linear-gradient(
+        180deg,
+        rgba(0, 0, 0, 0.30),
+        transparent 20%
+      ),
+      url('../images/inicio-2027.jpg') center 45% / cover no-repeat;
+  }
+
+  .portada-inicio nav {
+    background: rgba(15, 12, 10, 0.20);
+    backdrop-filter: blur(4px);
+  }
+
+  .portada-inicio .logo-nombre {
+    text-shadow: 0 2px 12px rgba(0, 0, 0, 0.35);
+  }
+
+}
