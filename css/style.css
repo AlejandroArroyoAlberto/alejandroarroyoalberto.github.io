@@ -556,3 +556,106 @@ footer {
   }
 }
 
+/* ===== NUEVA PORTADA 2027 ===== */
+
+header.portada-inicio {
+  box-sizing: border-box;
+  min-height: 100vh;
+  min-height: 100svh;
+  padding: 2rem 4%;
+  background:
+    linear-gradient(
+      90deg,
+      transparent 25%,
+      rgba(20, 14, 10, 0.15) 45%,
+      rgba(20, 14, 10, 0.72) 78%,
+      rgba(20, 14, 10, 0.85) 100%
+    ),
+    linear-gradient(
+      180deg,
+      rgba(0, 0, 0, 0.55),
+      transparent 25%
+    ),
+    url('../images/inicio-2027.jpg') center 45% / cover no-repeat;
+
+  display: grid;
+  grid-template-rows: auto 1fr;
+}
+
+/* Menú superior */
+
+.portada-inicio nav {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem 2rem;
+  margin: 0;
+}
+
+.portada-inicio nav a {
+  margin: 0;
+  font-size: 1rem;
+  font-weight: 400;
+  color: #f7f4f1;
+  transition: color 0.3s ease;
+}
+
+.portada-inicio nav a:hover {
+  color: var(--acento);
+}
+
+/* Nombre artístico */
+
+header.portada-inicio .logo-nombre {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: clamp(3rem, 6.7vw, 8rem);
+  font-weight: 400;
+  line-height: 0.95;
+  letter-spacing: -0.035em;
+  text-transform: none;
+  text-align: left;
+  width: 48%;
+  justify-self: end;
+  align-self: center;
+  margin: 0;
+}
+
+.portada-inicio .logo-nombre a {
+  color: #f7f4f1;
+}
+
+/* Versión móvil */
+
+@media screen and (max-width: 768px) {
+
+  header.portada-inicio {
+    padding: 1.5rem;
+    background:
+      linear-gradient(
+        180deg,
+        rgba(0, 0, 0, 0.65),
+        transparent 30%,
+        transparent 45%,
+        rgba(20, 14, 10, 0.9) 100%
+      ),
+      url('../images/inicio-2027.jpg') 25% center / cover no-repeat;
+  }
+
+  .portada-inicio nav {
+    gap: 0.7rem 1.2rem;
+  }
+
+  .portada-inicio nav a {
+    font-size: 0.85rem;
+  }
+
+  header.portada-inicio .logo-nombre {
+    width: 100%;
+    font-size: clamp(2.8rem, 11vw, 5rem);
+    justify-self: center;
+    align-self: end;
+    margin-bottom: 3rem;
+  }
+}
+
