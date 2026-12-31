@@ -722,3 +722,92 @@ header:not(.portada-inicio) nav a {
     font-size: 0.85rem;
   }
 }
+
+/* ===== BIOGRAFÍA EDITORIAL 2027 ===== */
+
+#biografia {
+  box-sizing: border-box;
+  width: 100%;
+  max-width: none;
+  margin: 0;
+  padding: 5rem 4%;
+  background: #1b1b1b;
+}
+
+/* Título */
+
+#biografia h2 {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: 3.5rem;
+  font-weight: 500;
+  color: var(--acento);
+  margin: 0 0 3rem;
+}
+
+/* Distribución */
+
+.biografia-contenido {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.5fr);
+  gap: 4rem;
+  max-width: 1250px;
+  margin: 0 auto;
+  align-items: start;
+}
+
+/* Retrato */
+
+.biografia-imagen {
+  position: sticky;
+  top: 2rem;
+}
+
+.biografia-imagen img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+/* Texto */
+
+#biografia .biografia-texto p {
+  margin: 0 0 1.5rem;
+  font-size: 1.05rem;
+  line-height: 1.9;
+  text-align: left;
+  color: var(--texto-principal);
+}
+
+#biografia .biografia-texto p:last-child {
+  margin-bottom: 0;
+}
+
+/* Versión móvil */
+
+@media screen and (max-width: 768px) {
+
+  #biografia {
+    padding: 3rem 1.5rem;
+  }
+
+  #biografia h2 {
+    font-size: 2.8rem;
+    margin-bottom: 2rem;
+  }
+
+  .biografia-contenido {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+
+  .biografia-imagen {
+    position: static;
+    max-width: 450px;
+    margin: auto;
+  }
+
+  #biografia .biografia-texto p {
+    font-size: 1rem;
+    line-height: 1.8;
+  }
+}
